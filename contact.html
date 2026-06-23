@@ -1,0 +1,275 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Contact Us | Main Crafts Technology</title>
+  <meta name="description" content="Get in touch with Main Crafts Technology. Submit your project requirements using our validated contact form, or find our address, phone number, and hours.">
+  
+  <!-- Font Awesome Icons -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+  
+  <!-- CSS Stylesheet -->
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <!-- Preloader -->
+  <div id="preloader">
+    <div class="spinner"></div>
+  </div>
+
+  <!-- Header / Navigation Bar -->
+  <header>
+    <div class="container">
+      <a href="index.html" class="logo">
+        <i class="fas fa-cubes"></i> Main<span>Crafts</span>
+      </a>
+      
+      <ul class="nav-menu">
+        <li><a href="index.html" class="nav-link">Home</a></li>
+        <li><a href="about.html" class="nav-link">About</a></li>
+        <li><a href="contact.html" class="nav-link">Contact</a></li>
+      </ul>
+
+      <div style="display: flex; align-items: center; gap: 16px;">
+        <button id="themeToggle" class="theme-toggle-btn" aria-label="Toggle dark mode">
+          <i class="fas fa-moon"></i>
+        </button>
+        
+        <button class="hamburger" aria-label="Open mobile menu">
+          <span></span>
+          <span></span>
+          <span></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- Hero / Breadcrumb Section -->
+  <section class="hero" style="min-height: auto; padding: 140px 0 60px; background-color: var(--card-bg);">
+    <div class="container">
+      <div style="text-align: center;">
+        <span class="hero-tagline">Get In Touch</span>
+        <h1 style="font-size: 40px; margin-bottom: 12px;">Contact <span>Our Team</span></h1>
+        <p style="max-width: 600px; margin: 0 auto; color: var(--text-color);">Have a project in mind or need technical guidance? Reach out today, and our team will get back to you within 24 hours.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Contact Section Grid -->
+  <section class="section">
+    <div class="container">
+      <div class="contact-grid">
+        <!-- Left: Contact Details Panel -->
+        <div class="contact-info-panel reveal">
+          <div>
+            <h2>Contact Information</h2>
+            <p>Reach out to us directly through any of our channels, or drop in at our innovation hub in New York.</p>
+            
+            <div class="contact-detail-items">
+              <!-- Detail 1: Address -->
+              <div class="contact-detail-item">
+                <div class="contact-detail-icon">
+                  <i class="fas fa-map-marker-alt"></i>
+                </div>
+                <div class="contact-detail-content">
+                  <h4>Our Location</h4>
+                  <p>100 Innovation Way, Suite 400,<br>Tech District, NY 10001</p>
+                </div>
+              </div>
+
+              <!-- Detail 2: Email -->
+              <div class="contact-detail-item">
+                <div class="contact-detail-icon">
+                  <i class="fas fa-envelope"></i>
+                </div>
+                <div class="contact-detail-content">
+                  <h4>Email Us</h4>
+                  <p>hello@maincraftstechnology.com</p>
+                </div>
+              </div>
+
+              <!-- Detail 3: Phone -->
+              <div class="contact-detail-item">
+                <div class="contact-detail-icon">
+                  <i class="fas fa-phone-alt"></i>
+                </div>
+                <div class="contact-detail-content">
+                  <h4>Call Us</h4>
+                  <p>+1 (555) 019-2834</p>
+                </div>
+              </div>
+
+              <!-- Detail 4: Hours -->
+              <div class="contact-detail-item">
+                <div class="contact-detail-icon">
+                  <i class="fas fa-clock"></i>
+                </div>
+                <div class="contact-detail-content">
+                  <h4>Working Hours</h4>
+                  <p>Mon - Fri: 9:00 AM - 6:00 PM EST</p>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Social Links in Panel -->
+          <div class="social-links">
+            <a href="#" class="social-link" aria-label="Facebook"><i class="fab fa-facebook-f"></i></a>
+            <a href="#" class="social-link" aria-label="Twitter"><i class="fab fa-twitter"></i></a>
+            <a href="#" class="social-link" aria-label="LinkedIn"><i class="fab fa-linkedin-in"></i></a>
+            <a href="#" class="social-link" aria-label="GitHub"><i class="fab fa-github"></i></a>
+          </div>
+        </div>
+
+        <!-- Right: Contact Form Panel with JS validations -->
+        <div class="contact-form-wrapper reveal" style="transition-delay: 0.1s;">
+          <h2 style="font-size: 26px; margin-bottom: 24px;">Send Us A Message</h2>
+          <form id="contactForm" novalidate>
+            <div class="form-group-row">
+              <!-- Name -->
+              <div class="form-group">
+                <label for="name">Full Name *</label>
+                <input type="text" id="name" name="name" placeholder="John Doe">
+                <span class="form-error" id="nameError"></span>
+              </div>
+              <!-- Email -->
+              <div class="form-group">
+                <label for="email">Email Address *</label>
+                <input type="email" id="email" name="email" placeholder="john@example.com">
+                <span class="form-error" id="emailError"></span>
+              </div>
+            </div>
+
+            <div class="form-group-row">
+              <!-- Phone -->
+              <div class="form-group">
+                <label for="phone">Phone Number *</label>
+                <input type="tel" id="phone" name="phone" placeholder="(123) 456-7890">
+                <span class="form-error" id="phoneError"></span>
+              </div>
+              <!-- Subject -->
+              <div class="form-group">
+                <label for="subject">Subject *</label>
+                <input type="text" id="subject" name="subject" placeholder="Project Inquiry">
+                <span class="form-error" id="subjectError"></span>
+              </div>
+            </div>
+
+            <!-- Message -->
+            <div class="form-group">
+              <label for="message">Your Message *</label>
+              <textarea id="message" name="message" rows="5" placeholder="Tell us about your project requirements, timeline, and scope..."></textarea>
+              <span class="form-error" id="messageError"></span>
+            </div>
+
+            <button type="submit" class="btn btn-primary" style="width: 100%; border: none;">
+              Send Message <i class="fas fa-paper-plane" style="margin-left: 8px;"></i>
+            </button>
+          </form>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Success Confirmation Modal Popup -->
+  <div id="successModal" class="success-modal-overlay">
+    <div class="success-modal">
+      <div class="success-icon">
+        <i class="fas fa-check"></i>
+      </div>
+      <h3>Message Sent!</h3>
+      <p style="color: var(--text-color);">Thank you for contacting Main Crafts Technology. Your message has been validated and submitted successfully. Our team will contact you shortly.</p>
+      <button id="closeModal" class="btn btn-primary">Okay</button>
+    </div>
+  </div>
+
+  <!-- Newsletter CTA Section -->
+  <section class="section" style="padding-bottom: 0;">
+    <div class="container">
+      <div class="newsletter-cta reveal">
+        <h2>Start Building Your Ideas</h2>
+        <p>Subscribe to our newsletter to receive the latest design updates, technical resources, and exclusive developer advice.</p>
+        <form class="newsletter-form" onsubmit="event.preventDefault(); alert('Subscribed successfully!'); this.reset();">
+          <input type="email" placeholder="Enter your email address" required aria-label="Email for newsletter">
+          <button type="submit" class="btn btn-primary">Subscribe</button>
+        </form>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer>
+    <div class="container">
+      <div class="footer-grid">
+        <!-- About Column -->
+        <div class="footer-col-about">
+          <h3><i class="fas fa-cubes"></i> Main Crafts</h3>
+          <p>Main Crafts Technology builds high-performance responsive web interfaces, modern custom software platforms, and intuitive UX design systems.</p>
+          <div class="social-links">
+            <a href="#" class="social-link" aria-label="Facebook"><i class="fab fa-facebook-f"></i></a>
+            <a href="#" class="social-link" aria-label="Twitter"><i class="fab fa-twitter"></i></a>
+            <a href="#" class="social-link" aria-label="LinkedIn"><i class="fab fa-linkedin-in"></i></a>
+            <a href="#" class="social-link" aria-label="GitHub"><i class="fab fa-github"></i></a>
+          </div>
+        </div>
+
+        <!-- Quick Links Column -->
+        <div class="footer-col">
+          <h4>Quick Links</h4>
+          <ul class="footer-links">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="about.html">About Us</a></li>
+            <li><a href="contact.html">Contact Us</a></li>
+          </ul>
+        </div>
+
+        <!-- Services Links Column -->
+        <div class="footer-col">
+          <h4>Services</h4>
+          <ul class="footer-links">
+            <li><a href="#">Web Design</a></li>
+            <li><a href="#">Development</a></li>
+            <li><a href="#">SEO Auditing</a></li>
+            <li><a href="#">Mobile Apps</a></li>
+          </ul>
+        </div>
+
+        <!-- Contact details column -->
+        <div class="footer-col">
+          <h4>Contact Us</h4>
+          <ul class="footer-contact-info">
+            <li>
+              <i class="fas fa-map-marker-alt"></i>
+              <span>100 Innovation Way, Suite 400,<br>Tech District, NY 10001</span>
+            </li>
+            <li>
+              <i class="fas fa-envelope"></i>
+              <span>hello@maincraftstechnology.com</span>
+            </li>
+            <li>
+              <i class="fas fa-phone-alt"></i>
+              <span>+1 (555) 019-2834</span>
+            </li>
+          </ul>
+        </div>
+      </div>
+
+      <!-- Footer Bottom -->
+      <div class="footer-bottom">
+        <p>&copy; 2026 Main Crafts Technology. All rights reserved.</p>
+        <p>Designed with <i class="fas fa-heart" style="color: #EF4444;"></i> for Modern Startups.</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Scroll To Top Button -->
+  <button id="scrollTop" class="scroll-to-top" aria-label="Scroll to top">
+    <i class="fas fa-chevron-up"></i>
+  </button>
+
+  <!-- JavaScript File -->
+  <script src="js/script.js"></script>
+</body>
+</html>

@@ -1,0 +1,324 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>About Us | Main Crafts Technology</title>
+  <meta name="description" content="Meet the team at Main Crafts Technology. Learn about our mission, vision, statistics, design skills, and the developers behind our premium products.">
+  
+  <!-- Font Awesome Icons -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+  
+  <!-- CSS Stylesheet -->
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <!-- Preloader -->
+  <div id="preloader">
+    <div class="spinner"></div>
+  </div>
+
+  <!-- Header / Navigation Bar -->
+  <header>
+    <div class="container">
+      <a href="index.html" class="logo">
+        <i class="fas fa-cubes"></i> Main<span>Crafts</span>
+      </a>
+      
+      <ul class="nav-menu">
+        <li><a href="index.html" class="nav-link">Home</a></li>
+        <li><a href="about.html" class="nav-link">About</a></li>
+        <li><a href="contact.html" class="nav-link">Contact</a></li>
+      </ul>
+
+      <div style="display: flex; align-items: center; gap: 16px;">
+        <button id="themeToggle" class="theme-toggle-btn" aria-label="Toggle dark mode">
+          <i class="fas fa-moon"></i>
+        </button>
+        
+        <button class="hamburger" aria-label="Open mobile menu">
+          <span></span>
+          <span></span>
+          <span></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- Hero / Breadcrumb Section -->
+  <section class="hero" style="min-height: auto; padding: 140px 0 60px; background-color: var(--card-bg);">
+    <div class="container">
+      <div style="text-align: center;">
+        <span class="hero-tagline">Learn Our Story</span>
+        <h1 style="font-size: 40px; margin-bottom: 12px;">About <span>Our Company</span></h1>
+        <p style="max-width: 600px; margin: 0 auto; color: var(--text-color);">We are a passionate team of designers, engineers, and strategists driven to create elegant digital experiences.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Company Introduction (Who we are, Mission, Vision) -->
+  <section class="section">
+    <div class="container">
+      <div class="about-intro-grid">
+        <div class="reveal">
+          <h2 style="font-size: 32px; margin-bottom: 20px; line-height: 1.3;">We Craft High-Performance Software For Ambitious Brands</h2>
+          <p style="margin-bottom: 16px;">Founded in 2018, Main Crafts Technology has evolved from a boutique development agency into a trusted strategic partner for early-stage startups and Fortune 500 corporations alike. We build digital infrastructures that combine top-tier responsiveness with cutting-edge visuals.</p>
+          <p>We treat every project as a collaborative product development cycle. Our methodology is built on transparent communication, automated test suites, and strict adherence to modern clean code standards.</p>
+        </div>
+        <div class="reveal" style="transition-delay: 0.1s;">
+          <div class="mission-vision">
+            <div class="mv-card">
+              <h3><i class="fas fa-rocket"></i> Our Mission</h3>
+              <p style="font-size: 14px; margin-top: 8px;">To empower organizations through robust, custom-engineered software platforms that accelerate growth and engage modern audiences.</p>
+            </div>
+            <div class="mv-card">
+              <h3><i class="fas fa-eye"></i> Our Vision</h3>
+              <p style="font-size: 14px; margin-top: 8px;">To set the benchmark for quality in digital experiences by integrating modern design thinking with robust software craftsmanship.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Statistics Counters Section -->
+  <section class="section section-bg">
+    <div class="container">
+      <div class="stats-grid">
+        <!-- Stat 1: Projects Completed -->
+        <div class="stat-card reveal">
+          <div class="stat-number" data-target="248" data-suffix="+">0</div>
+          <div class="stat-label">Projects Completed</div>
+        </div>
+
+        <!-- Stat 2: Happy Clients -->
+        <div class="stat-card reveal" style="transition-delay: 0.1s;">
+          <div class="stat-number" data-target="152" data-suffix="+">0</div>
+          <div class="stat-label">Happy Clients</div>
+        </div>
+
+        <!-- Stat 3: Years of Experience -->
+        <div class="stat-card reveal" style="transition-delay: 0.2s;">
+          <div class="stat-number" data-target="8" data-suffix="+">0</div>
+          <div class="stat-label">Years of Experience</div>
+        </div>
+
+        <!-- Stat 4: Team Members -->
+        <div class="stat-card reveal" style="transition-delay: 0.3s;">
+          <div class="stat-number" data-target="18" data-suffix="+">0</div>
+          <div class="stat-label">Team Engineers</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Skills Section with Progress Bars -->
+  <section class="section">
+    <div class="container">
+      <div class="skills-grid">
+        <div class="reveal">
+          <span class="section-subtitle">Our Capabilities</span>
+          <h2 style="font-size: 32px; margin-bottom: 20px;">Mastery In Modern Web Standards</h2>
+          <p style="margin-bottom: 16px;">We pride ourselves on technical excellence. Our core development workflow leverages semantic HTML architectures, high-performance modular CSS, and modern asynchronous JavaScript design patterns.</p>
+          <p>Our design team utilizes industry-standard design tools to construct responsive design grids, component design systems, and rich micro-interactions prior to coding.</p>
+        </div>
+
+        <div class="reveal" style="transition-delay: 0.1s;">
+          <!-- Skill 1: HTML -->
+          <div class="skill-item">
+            <div class="skill-info">
+              <span>HTML5 Semantic Layouts</span>
+              <span>95%</span>
+            </div>
+            <div class="skill-bar-bg">
+              <div class="skill-bar-fill" data-width="95"></div>
+            </div>
+          </div>
+
+          <!-- Skill 2: CSS -->
+          <div class="skill-item">
+            <div class="skill-info">
+              <span>CSS3 Flexbox, Grid & Variables</span>
+              <span>90%</span>
+            </div>
+            <div class="skill-bar-bg">
+              <div class="skill-bar-fill" data-width="90"></div>
+            </div>
+          </div>
+
+          <!-- Skill 3: JavaScript -->
+          <div class="skill-item">
+            <div class="skill-info">
+              <span>Vanilla ES6+ JavaScript</span>
+              <span>85%</span>
+            </div>
+            <div class="skill-bar-bg">
+              <div class="skill-bar-fill" data-width="85"></div>
+            </div>
+          </div>
+
+          <!-- Skill 4: UI Design -->
+          <div class="skill-item">
+            <div class="skill-info">
+              <span>UI/UX Interface Design</span>
+              <span>80%</span>
+            </div>
+            <div class="skill-bar-bg">
+              <div class="skill-bar-fill" data-width="80"></div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Team Section -->
+  <section class="section section-bg">
+    <div class="container">
+      <div class="section-header reveal">
+        <span class="section-subtitle">The Innovators</span>
+        <h2 class="section-title">Meet Our Team</h2>
+        <p>A collective of experienced developers, creative designers, and structured project managers dedicated to excellence.</p>
+      </div>
+
+      <div class="team-grid">
+        <!-- Team Member 1: CEO -->
+        <div class="team-card reveal">
+          <div class="team-img-wrapper">
+            <img src="images/team-1.png" alt="David Harrison - CEO">
+            <div class="team-socials">
+              <a href="#" aria-label="Twitter"><i class="fab fa-twitter"></i></a>
+              <a href="#" aria-label="LinkedIn"><i class="fab fa-linkedin-in"></i></a>
+              <a href="#" aria-label="GitHub"><i class="fab fa-github"></i></a>
+            </div>
+          </div>
+          <div class="team-info">
+            <h3>David Harrison</h3>
+            <span>CEO & Founder</span>
+          </div>
+        </div>
+
+        <!-- Team Member 2: Designer -->
+        <div class="team-card reveal" style="transition-delay: 0.1s;">
+          <div class="team-img-wrapper">
+            <img src="images/team-2.png" alt="Sophia Martinez - Designer">
+            <div class="team-socials">
+              <a href="#" aria-label="Twitter"><i class="fab fa-twitter"></i></a>
+              <a href="#" aria-label="LinkedIn"><i class="fab fa-linkedin-in"></i></a>
+              <a href="#" aria-label="Dribbble"><i class="fab fa-dribbble"></i></a>
+            </div>
+          </div>
+          <div class="team-info">
+            <h3>Sophia Martinez</h3>
+            <span>Lead UI/UX Designer</span>
+          </div>
+        </div>
+
+        <!-- Team Member 3: Lead Developer -->
+        <div class="team-card reveal" style="transition-delay: 0.2s;">
+          <div class="team-img-wrapper">
+            <img src="images/team-3.png" alt="Marcus Vance - Engineer">
+            <div class="team-socials">
+              <a href="#" aria-label="Twitter"><i class="fab fa-twitter"></i></a>
+              <a href="#" aria-label="LinkedIn"><i class="fab fa-linkedin-in"></i></a>
+              <a href="#" aria-label="GitHub"><i class="fab fa-github"></i></a>
+            </div>
+          </div>
+          <div class="team-info">
+            <h3>Marcus Vance</h3>
+            <span>Lead Software Engineer</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Newsletter CTA Section -->
+  <section class="section" style="padding-bottom: 0;">
+    <div class="container">
+      <div class="newsletter-cta reveal">
+        <h2>Start Building Your Ideas</h2>
+        <p>Subscribe to our newsletter to receive the latest design updates, technical resources, and exclusive developer advice.</p>
+        <form class="newsletter-form" onsubmit="event.preventDefault(); alert('Subscribed successfully!'); this.reset();">
+          <input type="email" placeholder="Enter your email address" required aria-label="Email for newsletter">
+          <button type="submit" class="btn btn-primary">Subscribe</button>
+        </form>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer>
+    <div class="container">
+      <div class="footer-grid">
+        <!-- About Column -->
+        <div class="footer-col-about">
+          <h3><i class="fas fa-cubes"></i> Main Crafts</h3>
+          <p>Main Crafts Technology builds high-performance responsive web interfaces, modern custom software platforms, and intuitive UX design systems.</p>
+          <div class="social-links">
+            <a href="#" class="social-link" aria-label="Facebook"><i class="fab fa-facebook-f"></i></a>
+            <a href="#" class="social-link" aria-label="Twitter"><i class="fab fa-twitter"></i></a>
+            <a href="#" class="social-link" aria-label="LinkedIn"><i class="fab fa-linkedin-in"></i></a>
+            <a href="#" class="social-link" aria-label="GitHub"><i class="fab fa-github"></i></a>
+          </div>
+        </div>
+
+        <!-- Quick Links Column -->
+        <div class="footer-col">
+          <h4>Quick Links</h4>
+          <ul class="footer-links">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="about.html">About Us</a></li>
+            <li><a href="contact.html">Contact Us</a></li>
+          </ul>
+        </div>
+
+        <!-- Services Links Column -->
+        <div class="footer-col">
+          <h4>Services</h4>
+          <ul class="footer-links">
+            <li><a href="#">Web Design</a></li>
+            <li><a href="#">Development</a></li>
+            <li><a href="#">SEO Auditing</a></li>
+            <li><a href="#">Mobile Apps</a></li>
+          </ul>
+        </div>
+
+        <!-- Contact details column -->
+        <div class="footer-col">
+          <h4>Contact Us</h4>
+          <ul class="footer-contact-info">
+            <li>
+              <i class="fas fa-map-marker-alt"></i>
+              <span>100 Innovation Way, Suite 400,<br>Tech District, NY 10001</span>
+            </li>
+            <li>
+              <i class="fas fa-envelope"></i>
+              <span>hello@maincraftstechnology.com</span>
+            </li>
+            <li>
+              <i class="fas fa-phone-alt"></i>
+              <span>+1 (555) 019-2834</span>
+            </li>
+          </ul>
+        </div>
+      </div>
+
+      <!-- Footer Bottom -->
+      <div class="footer-bottom">
+        <p>&copy; 2026 Main Crafts Technology. All rights reserved.</p>
+        <p>Designed with <i class="fas fa-heart" style="color: #EF4444;"></i> for Modern Startups.</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Scroll To Top Button -->
+  <button id="scrollTop" class="scroll-to-top" aria-label="Scroll to top">
+    <i class="fas fa-chevron-up"></i>
+  </button>
+
+  <!-- JavaScript File -->
+  <script src="js/script.js"></script>
+</body>
+</html>
